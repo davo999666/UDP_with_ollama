@@ -1,0 +1,11 @@
+fastapi==0.135.2
+uvicorn==0.42.0
+aiortc==1.14.0
+httpx==0.28.1
+python-multipart==0.0.22
+faster-whisper==1.2.1
+numpy==2.4.4
+av==16.1.0
+soundfile==0.13.1
+ctranslate2==4.7.1
+edge-tts
